@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>曼都常樂店 | 2026 年度短影音計畫</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f1f5f9;
+        }
+        
+        .dark-card {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        /* Checkbox style */
+        .custom-checkbox:checked + div {
+            background-color: #fefce8;
+            border-color: #ca8a04;
+            position: relative;
+        }
+        /* 左側黃色飾條 */
+        .custom-checkbox:checked + div::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background-color: #ca8a04;
+            border-top-left-radius: 0.5rem;
+            border-bottom-left-radius: 0.5rem;
+        }
+        
+        /* 勾選圈圈樣式變化 */
+        .custom-checkbox:checked + div .check-icon {
+            background-color: #eab308; /* yellow-500 */
+            border-color: #eab308;
+            color: white;
+        }
+
+        /* Script Outline Animation */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] summary ~ * {
+            animation: slideDown 0.3s ease-in-out;
+        }
+        @keyframes slideDown {
+            0% { opacity: 0; transform: translateY(-10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Toast Notification Animation */
+        @keyframes slideIn {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+        .toast {
+            animation: slideIn 0.3s ease-out forwards;
+        }
+        .toast.hiding {
+            animation: fadeOut 0.3s ease-in forwards;
+        }
+    </style>
+</head>
+<body class="text-slate-800 pb-32">
+
+    <!-- 頂部標題區 -->
+    <header class="dark-card text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-md mx-auto px-5 py-4 flex justify-between items-center">
+            <div>
+                <p class="text-[10px] text-yellow-500 font-bold tracking-widest uppercase mb-1">Renata x Mentor</p>
+                <h1 class="text-lg font-bold">曼都常樂店 年度計畫</h1>
+            </div>
+            <div class="text-right">
+                <span class="bg-yellow-600 text-[10px] px-2 py-1 rounded text-white">2026-2027</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-md mx-auto px-4 mt-6 space-y-6">
+
+        <!-- 1. 核心定位卡片 -->
+        <section class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-yellow-500 relative overflow-hidden">
+            <div class="absolute right-0 top-0 p-4 opacity-5">
+                <svg width="100" height="100" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            
+            <h2 class="text-xl font-bold text-slate-900 leading-snug mb-3 mt-2">
+                你的<span class="text-yellow-600">幸運美髮設計師</span>
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+                建立「專業職人 × 在地生活」的豐富內容。透過 120 支高質量短影音，不只做髮型，更傳遞幸運與自信。
+            </p>
+        </section>
+
+        <!-- 2. 四大核心指標 -->
+        <section>
+            <h3 class="text-sm font-bold text-slate-400 uppercase mb-3 px-1">Core Objectives | 核心指標</h3>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100">
+                    <div class="text-yellow-600 mb-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h4 class="font-bold text-sm">內容豐富度</h4>
+                    <p class="text-[10px] text-slate-500 mt-1">擴展至生活、專業、店鋪文化多維度</p>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100">
+                    <div class="text-yellow-600 mb-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                    </div>
+                    <h4 class="font-bold text-sm">人物特色</h4>
+                    <p class="text-[10px] text-slate-500 mt-1">專業職人、善良虔誠、強運體質、在地生活</p>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100">
+                    <div class="text-yellow-600 mb-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h4 class="font-bold text-sm">團隊賦權</h4>
+                    <p class="text-[10px] text-slate-500 mt-1">與員工共同拍攝，提升凝聚力</p>
+                </div>
+                <div class="bg-white p-3 rounded-xl shadow-sm border border-slate-100">
+                    <div class="text-yellow-600 mb-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h4 class="font-bold text-sm">受眾連結</h4>
+                    <p class="text-[10px] text-slate-500 mt-1">深化28-45歲女性信任感</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 年度拍攝與發布檔期 (維持原樣) -->
+        <section>
+            <h3 class="text-sm font-bold text-slate-400 uppercase mb-3 px-1">Schedule | 年度檔期規劃</h3>
+            <div class="space-y-2">
+                <!-- 01/12 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-800 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">01/12 拍</div>
+                        <div class="text-yellow-600">3月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-xs font-bold bg-slate-100 px-2 py-0.5 rounded text-slate-600">春季</span>
+                        <h4 class="text-sm font-bold text-slate-800 mt-1">春季髮型趨勢 · 蛻變</h4>
+                    </div>
+                </div>
+                
+                <!-- 02/02 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">02/02 拍</div>
+                        <div>4月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">清明潤髮 · 修復篇</h4>
+                    </div>
+                </div>
+
+                <!-- 03/23 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">03/23 拍</div>
+                        <div>5月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">母親節致敬 · 感恩篇</h4>
+                    </div>
+                </div>
+
+                <!-- 04/10 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">04/10 拍</div>
+                        <div>6月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">夏日輕盈 · 清爽篇</h4>
+                    </div>
+                </div>
+
+                <!-- 05/04 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">05/04 拍</div>
+                        <div>7月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">盛夏護理 · 深度修復篇</h4>
+                    </div>
+                </div>
+
+                <!-- 06/05 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">06/05 拍</div>
+                        <div>8月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">秋冬預備 · 蓄勢篇</h4>
+                    </div>
+                </div>
+
+                <!-- 07/03 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">07/03 拍</div>
+                        <div>9月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">秋季變髮 · 熟齡風采篇</h4>
+                    </div>
+                </div>
+
+                <!-- 08/07 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">08/07 拍</div>
+                        <div>10月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-xs font-bold bg-slate-100 px-2 py-0.5 rounded text-slate-600">在地</span>
+                        <h4 class="text-sm font-bold text-slate-800 mt-1">雙十國慶 · 在地文化篇</h4>
+                    </div>
+                </div>
+
+                <!-- 09/04 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">09/04 拍</div>
+                        <div>11月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-xs font-bold bg-slate-100 px-2 py-0.5 rounded text-slate-600">人設</span>
+                        <h4 class="text-sm font-bold text-slate-800 mt-1">感恩祝福 · 修行篇</h4>
+                    </div>
+                </div>
+
+                <!-- 10/02 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">10/02 拍</div>
+                        <div>12月發布</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">年終盤點 · 迎新篇</h4>
+                    </div>
+                </div>
+
+                <!-- 11/06 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">11/06 拍</div>
+                        <div class="text-slate-400">27年1月</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">新年新氣象 · 專業養成篇</h4>
+                    </div>
+                </div>
+
+                <!-- 12/04 -->
+                <div class="flex items-center bg-white p-3 rounded-lg border-l-4 border-slate-200 shadow-sm">
+                    <div class="w-20 text-xs text-slate-500 border-r border-slate-100 pr-2 mr-3">
+                        <div class="font-bold text-slate-800">12/04 拍</div>
+                        <div class="text-slate-400">27年2月</div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-slate-800">情人節特企 · 愛自己篇</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 20選10 內容選單 (含腳本) -->
+        <section class="pb-20" id="selection-section">
+            <h3 class="text-sm font-bold text-slate-400 uppercase mb-3 px-1 flex justify-between items-center">
+                <span>Select Content | 20選10 主題</span>
+                <span id="counter-badge" class="text-[10px] bg-slate-200 text-slate-600 px-3 py-1 rounded-full transition-all">
+                    已選 0 / 10
+                </span>
+            </h3>
+            
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="bg-slate-900 text-white p-4">
+                    <div class="text-xs text-yellow-400 font-bold mb-1">2026/03 發布 (1/12拍攝)</div>
+                    <h2 class="text-lg font-bold">主題：春季髮型趨勢 · 蛻變篇</h2>
+                    <p class="text-xs text-slate-400 mt-1">請勾選 10 個您想拍攝的主題，點擊箭頭可查看腳本大綱。</p>
+                </div>
+
+                <div class="p-4 space-y-3" id="checkbox-container">
+                    
+                    <!-- A. 春季趨勢與換季保養 -->
+                    <div class="text-xs font-bold text-slate-400 mt-2 mb-1 pl-1">A. 春季趨勢與換季保養</div>
+                    
+                    <!-- Item 1 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="1. 2026 春季髮型趨勢重點整理">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">1. 2026 春季髮型趨勢重點整理</h4>
+                                    <p class="text-xs text-slate-500">整理今年春季在輪廓、層次與質感上的整體方向。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 點出多數人對「流行」的焦慮與誤解。<br><span class="text-slate-500">對話：「你有沒有發現，每到換季就開始擔心自己會不會過時？」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明 2026春季髮型的核心不是誇張，而是質感。<br><span class="text-slate-500">對話：「今年春天的趨勢，其實不是剪得多新，而是看起來夠不夠自然。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 拆解趨勢關鍵字：輪廓、層次、空氣感。<br><span class="text-slate-500">對話：「重點在輪廓輕一點、層次乾淨一點，像天生就長這樣。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 安定觀眾，流行是服務生活。<br><span class="text-slate-500">對話：「真正跟得上趨勢的，是讓生活更輕鬆的那種好看。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 2 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="2. 從冬天走到春天：頭皮氣候學">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">2. 從冬天走到春天：頭皮氣候學</h4>
+                                    <p class="text-xs text-slate-500">說明季節交替時，頭皮與氣候的狀況會怎麼改變。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 描述冬天頭皮在春天常出現的不適感。<br><span class="text-slate-500">對話：「很多人一到春天就覺得，頭皮怎麼突然變得很癢。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明季節轉換會引發的狀況，不是你有問題。<br><span class="text-slate-500">對話：「其實不需要太緊張，常見的季節轉換狀況有...」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 指出過渡期(換季)的保養重點。<br><span class="text-slate-500">對話：「重點是修護，這時候最需要安全感。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 給觀眾一個安心的判斷方向。<br><span class="text-slate-500">對話：「好的頭皮保養，是讓你在發現狀況的時候，可以舒緩不適。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 3 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="3. 春天的輕盈感怎麼做出來?">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">3. 春天的輕盈感怎麼做出來?</h4>
+                                    <p class="text-xs text-slate-500">層次與吹整方式打造自然蓬鬆感。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 點出「扁塌」是春天常見困擾。<br><span class="text-slate-500">對話：「春天最常聽到的一句話就是：我頭髮怎麼看起來很塌。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 破除「蓬=頭髮要很多才會蓬」的迷思。<br><span class="text-slate-500">對話：「其實真正的蓬，是靠設計。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 說明層次與吹整的配合。<br><span class="text-slate-500">對話：「層次剪對，技術用對，蓬鬆感自然就出來。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 回到「好整理」的價值。<br><span class="text-slate-500">對話：「好看的蓬，讓你每天都對自己滿意。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+                    
+                    <!-- Item 4 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="4. 過完年後，髮質需要怎麼修復?">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">4. 過完年後，髮質需要怎麼修復?</h4>
+                                    <p class="text-xs text-slate-500">解析春節期間染燙或作息影響後的修護重點。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 共感過年後的疲勞狀態。<br><span class="text-slate-500">對話：「過完年，很多人照鏡子都覺得有點累。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 連結作息與頭皮與肌膚。<br><span class="text-slate-500">對話：「熬夜、應酬，其實頭皮都會記得提醒你。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 提出循序修復的概念與順序。<br><span class="text-slate-500">對話：「熬夜一天補三天，頭皮保養不是一次到位，是慢慢來。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 給觀眾耐心。<br><span class="text-slate-500">對話：「保養是持之以恆，時間會給你好的回饋。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 5 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="5. 春天毛躁怎麼救?從洗護開始調整">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">5. 春天毛躁怎麼救?從洗護開始調整</h4>
+                                    <p class="text-xs text-slate-500">說明春季濕度變化造成毛躁的原因與對策。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 描繪春天濕氣帶來的困擾。<br><span class="text-slate-500">對話：「一到春天，很多人開始覺得頭髮很不受控。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明毛躁不是頭髮壞，是狀態變了。<br><span class="text-slate-500">對話：「其實不是你髮質變差，是環境變了。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 提出調整方向而非神奇產品。<br><span class="text-slate-500">對話：「重點在補水跟順序，而不是一次抹很多。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 回到穩定感。<br><span class="text-slate-500">對話：「頭髮穩定了，心情就跟花一樣好。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 6 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="6. 今年春天，哪些髮色最值得嘗試">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">6. 今年春天，哪些髮色最值得嘗試</h4>
+                                    <p class="text-xs text-slate-500">分享當季流行色系與適合的膚色搭配。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 點出大家對「染新色」的猶豫。<br><span class="text-slate-500">對話：「很多人想染，但又怕太高調。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明流行色的實際樣貌。<br><span class="text-slate-500">對話：「今年的流行色，其實比你想的温柔。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 連結膚色與生活場景。<br><span class="text-slate-500">對話：「選對色，素顏都會有氣色。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 降低嘗試門檻。<br><span class="text-slate-500">對話：「適合的髮色，不需要勇氣的那種。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- B. 專業知識與造型教育 -->
+                    <div class="text-xs font-bold text-slate-400 mt-4 mb-1 pl-1">B. 專業知識與造型教育</div>
+
+                    <!-- Item 7 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="7. 臉型不同，髮型真的不能亂選">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">7. 臉型不同，髮型真的不能亂選</h4>
+                                    <p class="text-xs text-slate-500">解析常見臉型適合與不適合的剪裁方向。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出「剪完不適合」的真實經驗。<br><span class="text-slate-500">對話：「你有沒有剪過一顆，別人都說好，但就覺得彆扭。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明臉型是最好的參考。<br><span class="text-slate-500">對話：「臉型不是用來限制你，是幫你找到適合自己的髮型。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 點出設計師判斷的價值。<br><span class="text-slate-500">對話：「好的設計，是讓你除了看起來好看、也符合你的生活狀態。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 給觀眾安全感。<br><span class="text-slate-500">對話：「適合的髮型，會讓你每天都很快樂。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 8 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="8. 28-45歲，春天髮型可以怎麼選">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">8. 28-45歲，春天髮型可以怎麼選</h4>
+                                    <p class="text-xs text-slate-500">分析不同年齡層在實用與質感上的平衡。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出年齡焦慮。<br><span class="text-slate-500">對話：「這個年齡(35歲)，好像不適合內彎髮型了。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 拆解年齡與需求。<br><span class="text-slate-500">對話：「年齡改變的，只是生活的節奏，你喜歡的為什麼不可以？」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 提出設計重點。<br><span class="text-slate-500">對話：「舒服、好整理，比年輕和別人的眼光還重要。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 給觀眾信心。<br><span class="text-slate-500">對話：「適合的髮型，不分年紀。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 9 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="9. 燙與染一起做，層次感才完整">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">9. 燙與染一起做，層次感才完整</h4>
+                                    <p class="text-xs text-slate-500">說明燙染搭配時的順序與設計邏輯。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出混合服務的疑問。<br><span class="text-slate-500">對話：「很多人會問，燙跟染可以一起嗎？」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明搭配邏輯。<br><span class="text-slate-500">對話：「可以，但前提是設計清楚。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 點出層次的重要性。<br><span class="text-slate-500">對話：「層次對了，燙跟染才會加分。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 給安全結論。<br><span class="text-slate-500">對話：「不是能不能，是你有沒有時間。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 10 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="10. 髮型要撐久，居家保養才是關鍵">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">10. 髮型要撐久，居家保養才是關鍵</h4>
+                                    <p class="text-xs text-slate-500">整理簡單可執行的居家保養順序。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出「燙完很快走樣」的痛點。<br><span class="text-slate-500">對話：「很多人都說，怎麼燙完沒多久就亂了。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 指出關鍵在日常。<br><span class="text-slate-500">對話：「其實髮型壽命，八成都在家。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 給出簡化版頭髮保養整體邏輯。<br><span class="text-slate-500">對話：「順序對了，事情就簡單。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 回到可執行性。<br><span class="text-slate-500">對話：「你做得到的保養，才是真的有效。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- C. 人物特色與團隊故事 -->
+                    <div class="text-xs font-bold text-slate-400 mt-4 mb-1 pl-1">C. 人物特色與團隊故事</div>
+
+                    <!-- Item 11 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="11. 為什麼我會選擇現在這樣的設計方向">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">11. 為什麼我會選擇現在這樣的設計方向</h4>
+                                    <p class="text-xs text-slate-500">分享設計師的審美養成與價值觀。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出設計其實不是風格，是選擇。<br><span class="text-slate-500">對話：「很多人以為設計就是好不好看阿，酷不酷炫。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明價值觀的形成。<br><span class="text-slate-500">對話：「其實我在意的是，這個髮型適不適合你和你的生活。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 點出與顧客的關係。<br><span class="text-slate-500">對話：「如果你今天穿的很瞎趴來找我，我就幫你剪一個蝦趴的髮型...」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 建立長期信任。<br><span class="text-slate-500">對話：「設計不是一次而已，是陪你每一天的生活。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 12 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="12. 身形特色如何影響造型與穿搭">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">12. 身形特色如何影響造型與穿搭</h4>
+                                    <p class="text-xs text-slate-500">分享高身材在造型比例上的思考。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 提出身形困擾。<br><span class="text-slate-500">對話：「長這麼高有遇到什麼困擾嗎？」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 分享過去經驗。<br><span class="text-slate-500">對話：「曾經有過XXXX...」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 連結髮型角色。<br><span class="text-slate-500">對話：「髮型其實是整體的一部分。高的人也不是合XXX的髮型。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 回到自我接納。<br><span class="text-slate-500">對話：「懂自己比什麼都重要。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 13 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="13. 新進設計師的一段真實學習過程">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">13. 新進設計師的一段真實學習過程</h4>
+                                    <p class="text-xs text-slate-500">分享學習過程中的卡關與成長。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 呈現新手的不安。<br><span class="text-slate-500">對話：「一開始進來，其實每天都很緊張。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 描述學習過程。<br><span class="text-slate-500">對話：「剪壞、被糾正，其實都很正常。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 呈現轉變的瞬間。<br><span class="text-slate-500">對話：「直到有一天，客人點名找我。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 傳遞希望感。<br><span class="text-slate-500">對話：「每個厲害的人，都走過這段。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                    <!-- Item 14 -->
+                    <label class="block cursor-pointer">
+                        <input type="checkbox" class="custom-checkbox hidden" data-title="14. 每天工作的地方，為什麼要舒服">
+                        <div class="custom-card flex flex-col gap-3 p-3 rounded-lg border border-slate-100 transition-all hover:bg-slate-50">
+                            <div class="flex items-start gap-3">
+                                <div class="check-icon w-6 h-6 rounded-full border-2 border-slate-300 bg-white flex items-center justify-center text-transparent text-sm flex-shrink-0 font-bold transition-all">✓</div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-bold text-slate-800">14. 每天工作的地方，為什麼要舒服</h4>
+                                    <p class="text-xs text-slate-500">介紹沙龍空間與氛圍設計。</p>
+                                </div>
+                            </div>
+                            <details class="w-full mt-1">
+                                <summary class="text-xs text-yellow-600 font-bold cursor-pointer hover:underline flex items-center gap-1 ml-9">
+                                    查看腳本大綱 ▼
+                                </summary>
+                                <div class="mt-2 ml-9 p-3 bg-slate-100 rounded text-xs text-slate-600 leading-relaxed border border-slate-200">
+                                    <p><strong class="text-slate-800">【起】</strong> 帶出「空間感」。<br><span class="text-slate-500">對話：「你有沒有發現，舒服的地方待得比較久。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【承】</strong> 說明空間設計理念。<br><span class="text-slate-500">對話：「我們希望你一進來就放鬆。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【轉】</strong> 連結服務體驗。<br><span class="text-slate-500">對話：「環境穩定，人也會安定。」</span></p>
+                                    <p class="mt-2"><strong class="text-slate-800">【合】</strong> 建立第一印象。<br><span class="text-slate-500">對話：「這裡，是讓你慢下來的地方。」</span></p>
+                                </div>
+                            </details>
+                        </div>
+                    </label>
+
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- 底部懸浮按鈕 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 p-4 shadow-lg z-50">
+        <div class="max-w-md mx-auto flex items-center justify-between gap-4">
+            <div class="text-sm">
+                <span class="block text-slate-500 text-xs">目前選擇</span>
+                <span id="floating-counter" class="font-bold text-slate-800 text-lg">0 <span class="text-sm font-normal text-slate-400">/ 10</span></span>
+            </div>
+            <button id="copy-btn" class="flex-1 bg-slate-900 text-yellow-400 font-bold py-3 px-6 rounded-xl shadow-lg flex items-center justify-center gap-2 active:scale-95 transition-transform">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+                複製選單傳給窗口
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast 訊息 -->
+    <div id="toast" class="fixed top-4 left-1/2 transform -translate-x-1/2 bg-slate-800 text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-3 z-[60] hidden">
+        <div class="text-green-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+        </div>
+        <span class="font-bold text-sm">已複製！請貼上至 LINE 群組</span>
+    </div>
+
+    <!-- 頁尾 (隱藏在按鈕後) -->
+    <footer class="text-center text-xs text-slate-400 pb-4">
+        <p>曼都髮型 常樂店 x 蕾娜塔髮品</p>
+    </footer>
+
+    <script>
+        // 取得 DOM 元素
+        const checkboxes = document.querySelectorAll('.custom-checkbox');
+        const counterBadge = document.getElementById('counter-badge');
+        const floatingCounter = document.getElementById('floating-counter');
+        const copyBtn = document.getElementById('copy-btn');
+        const toast = document.getElementById('toast');
+        const maxSelection = 10;
+
+        // 更新計數器
+        function updateCounter() {
+            const checkedCount = document.querySelectorAll('.custom-checkbox:checked').length;
+            
+            // 更新文字
+            const text = `已選 ${checkedCount} / ${maxSelection}`;
+            counterBadge.textContent = text;
+            floatingCounter.innerHTML = `${checkedCount} <span class="text-sm font-normal text-slate-400">/ ${maxSelection}</span>`;
+
+            // 樣式回饋
+            if (checkedCount === maxSelection) {
+                counterBadge.className = "text-[10px] bg-green-100 text-green-700 px-3 py-1 rounded-full transition-all font-bold";
+                copyBtn.classList.remove('bg-slate-900');
+                copyBtn.classList.add('bg-green-600');
+            } else if (checkedCount > maxSelection) {
+                counterBadge.className = "text-[10px] bg-red-100 text-red-700 px-3 py-1 rounded-full transition-all font-bold";
+                copyBtn.classList.add('bg-slate-900');
+                copyBtn.classList.remove('bg-green-600');
+            } else {
+                counterBadge.className = "text-[10px] bg-slate-200 text-slate-600 px-3 py-1 rounded-full transition-all";
+                copyBtn.classList.add('bg-slate-900');
+                copyBtn.classList.remove('bg-green-600');
+            }
+            
+            // Highlight selected cards
+            checkboxes.forEach(cb => {
+                const card = cb.parentElement.querySelector('.custom-card');
+                if(cb.checked) {
+                   card.classList.add('bg-yellow-50', 'border-yellow-400');
+                   card.classList.remove('border-slate-100', 'hover:bg-slate-50');
+                   // Check icon style update
+                   const icon = card.querySelector('.check-icon');
+                   icon.classList.remove('bg-white', 'border-slate-300', 'text-transparent');
+                   icon.classList.add('bg-yellow-500', 'border-yellow-500', 'text-white');
+                } else {
+                   card.classList.remove('bg-yellow-50', 'border-yellow-400');
+                   card.classList.add('border-slate-100', 'hover:bg-slate-50');
+                   // Check icon style reset
+                   const icon = card.querySelector('.check-icon');
+                   icon.classList.add('bg-white', 'border-slate-300', 'text-transparent');
+                   icon.classList.remove('bg-yellow-500', 'border-yellow-500', 'text-white');
+                }
+            });
+        }
+
+        // 監聽 Checkbox 點擊
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', updateCounter);
+        });
+
+        // 複製功能
+        copyBtn.addEventListener('click', async () => {
+            const checkedBoxes = document.querySelectorAll('.custom-checkbox:checked');
+            
+            if (checkedBoxes.length === 0) {
+                showToast('請至少選擇 1 個主題', true);
+                return;
+            }
+
+            let textToCopy = "【曼都常樂店 3月腳本選單確認】\n";
+            textToCopy += `📅 拍攝日期：01/12\n`;
+            textToCopy += `✅ 已選數量：${checkedBoxes.length} 支\n\n`;
+            
+            checkedBoxes.forEach((cb, index) => {
+                textToCopy += `${cb.dataset.title}\n`;
+            });
+            
+            textToCopy += "\n------------------\n請協助確認拍攝準備事項，謝謝！";
+
+            try {
+                // 嘗試使用 Clipboard API
+                await navigator.clipboard.writeText(textToCopy);
+                showToast('已複製！請貼上至 LINE 群組');
+            } catch (err) {
+                // Fallback: 舊版瀏覽器或 iframe 限制
+                const textArea = document.createElement("textarea");
+                textArea.value = textToCopy;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                showToast('已複製！請貼上至 LINE 群組');
+            }
+        });
+
+        // 顯示 Toast
+        function showToast(message, isError = false) {
+            const toastText = toast.querySelector('span');
+            const toastIcon = toast.querySelector('div');
+            
+            toastText.textContent = message;
+            
+            if (isError) {
+                toastIcon.innerHTML = '<svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>';
+            } else {
+                toastIcon.innerHTML = '<svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>';
+            }
+
+            toast.classList.remove('hidden', 'hiding');
+            
+            // 3秒後消失
+            setTimeout(() => {
+                toast.classList.add('hiding');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                    toast.classList.remove('hiding');
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
